@@ -1,0 +1,5 @@
+{
+  "name": "lut creator version 0.1",
+  "description": "Generates a color grading LUT (.cube) by analyzing a single reference image. The LUT reproduces the reference’s look and tone for use in Premiere Pro, DaVinci Resolve, or Final Cut.",
+  "requestFramePermissions": []
+}
